@@ -4,5 +4,7 @@ import { defineConfig } from "vite";
 import tsconfigPaths from "vite-tsconfig-paths";
 
 export default defineConfig({
+  // Served from https://amesyu.github.io/AtCoder-Games/
+  base: "/AtCoder-Games/",
   plugins: [tailwindcss(), reactRouter(), tsconfigPaths()],
 });
